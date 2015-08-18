@@ -78,18 +78,18 @@ Cargo and a shim makefile to invoke cargo for standard GNU targets.
   'borrowed' value (basically you shouldn't do anything potentially mutative
   anywhere while using it). This defeats one of the most useful features in
   Rust.
-  [Bug 737962](https://bugzilla.gnome.org/show_bug.cgi?id=737962)
+  [Bug 737962](https://bugzilla.gnome.org/show_bug.cgi?id=737962).
 
 * No bytestring type.
-  [Bug 737883](https://bugzilla.gnome.org/show_bug.cgi?id=737883)
+  [Bug 737883](https://bugzilla.gnome.org/show_bug.cgi?id=737883).
 
 * Special-case destruction methods, e.g.
-  http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/GstBuffer.html#gst-buffer-unmap
+  [gst_buffer_unmap](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/GstBuffer.html#gst-buffer-unmap).
 
 * Copy-on-write: the dynamic writability semantics of e.g.
   [gst_mini_object_make_writable](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstMiniObject.html#gst-mini-object-make-writable).
   Make-unique-reference methods per se are doable as long as the self parameter
-  and the return value are annotated `(ownership-transfer full)`
+  and the return value are annotated `(ownership-transfer full)`.
 
 ## Defaults cannot be taken at face value
 
