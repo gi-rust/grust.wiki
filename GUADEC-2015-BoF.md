@@ -93,6 +93,10 @@ Cargo and a shim makefile to invoke cargo for standard GNU targets.
   Make-unique-reference methods per se are doable as long as the self parameter
   and the return value are annotated `(ownership-transfer full)`.
 
+* `FnMut` closures are problematic with recursive callbacks. FFI calls made inside the closure call may
+  cause the callback to recurse, modifying the closure environment. This is opaque for the optimizer.
+  Experimentation needed to see if there is a real issue.
+
 ## Defaults cannot be taken at face value
 
 * The default string type is 'utf8'; in reality many APIs produce non-UTF8
