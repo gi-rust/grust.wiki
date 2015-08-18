@@ -82,6 +82,8 @@ Cargo and a shim makefile to invoke cargo for standard GNU targets.
 
 * No bytestring type.
   [Bug 737883](https://bugzilla.gnome.org/show_bug.cgi?id=737883).
+  Agreement: not needed, as zero-terminated byte strings are representable,
+  and we don't need any other special treatment for string data.
 
 * Special-case destruction methods, e.g.
   [gst_buffer_unmap](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/GstBuffer.html#gst-buffer-unmap).
