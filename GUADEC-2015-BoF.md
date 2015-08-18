@@ -110,7 +110,7 @@ Cargo and a shim makefile to invoke cargo for standard GNU targets.
 
 ## Ergonomics
 
-* Functions returning false when setting GError could be bound to return
+* Functions returning false when setting `GError` could be bound to return
   `Result::Ok(())` instead of a redundant `bool` success value.
   [Bug 708301](https://bugzilla.gnome.org/show_bug.cgi?id=708301).
   For functions with no out parameters, this is only a nuisance issue;
