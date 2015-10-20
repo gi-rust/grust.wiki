@@ -15,10 +15,10 @@ software stacks. The projects differ in scope, approach, activity, and
   free-time personal project, though there have been some contributions
   from other developers.
 
-* [Rust-GNOME](https://github.com/rust-gnome). Developed by a team, has seen
+* [Gtk-rs](https://github.com/gtk-rs). Developed by a team, has seen
   more activity lately, but no participation in the wider GNOME community
   (at the time of the BoF, contact through Mikhail on
-  [Gitter IM](https://gitter.im/rust-gnome/gtk)). The high-level
+  [Gitter IM](https://gitter.im/gtk-rs/gtk)). The high-level
   bindings are written manually, however there's been effort in automating
   creation of -sys crates.
 
