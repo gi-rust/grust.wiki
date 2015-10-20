@@ -92,7 +92,7 @@ Cargo and a shim makefile to invoke cargo for standard GNU targets.
 * Copy-on-write: the dynamic writability semantics of e.g.
   [gst_mini_object_make_writable](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gstreamer-GstMiniObject.html#gst-mini-object-make-writable).
   Make-unique-reference methods per se are doable as long as the self parameter
-  and the return value are annotated `(ownership-transfer full)`.
+  and the return value are annotated `(transfer full)`.
 
 * `FnMut` closures are problematic with recursive callbacks. FFI calls made inside the closure call may
   cause the callback to recurse, modifying the closure environment. This is opaque for the optimizer.
@@ -105,7 +105,7 @@ Cargo and a shim makefile to invoke cargo for standard GNU targets.
   return a bytestring for the consumer to perform a checking conversion,
   which is wasteful in the majority of correctly annotated cases.
 
-* Functions returning pointers not annotated `(allow-none)` may still return
+* Functions returning pointers not annotated `(nullable)` may still return
   null. Arguably should be treated as an annotation bug resulting in panic
   (runtime checks in debug builds).
 
