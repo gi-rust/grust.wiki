@@ -53,7 +53,8 @@ gtksourceview.
 [Rust Racer](https://github.com/phildawes/racer): autocompletion
 
 Support for integrated source browsing in Builder is complicated by lack of
-incremental compilation.
+incremental compilation. **Updated:** There is an
+[RFC](https://github.com/rust-lang/rfcs/pull/1298) in progress.
 
 ## Build systems
 
