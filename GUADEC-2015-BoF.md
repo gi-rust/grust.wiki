@@ -41,8 +41,8 @@ By convention on crates.io, the -sys crates import C APIs without providing
 any Rust idioms. This is a much smaller target for an automated generator,
 as the C declarations are fairly well represented in GIR.
 
-The Rust-Gnome project has created a
-[generator](https://github.com/rust-gnome/sys). There are some questionable
+The Gtk-rs project has a
+[generator](https://github.com/gtk-rs/sys). There are some questionable
 choices in implementation, but on the whole it seems to be workable.
 
 # Tools support
